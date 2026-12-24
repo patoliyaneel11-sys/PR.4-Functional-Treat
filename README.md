@@ -1,10 +1,8 @@
 # 📊 Data Analyzer and Transformer Program
 
-A menu-driven Python application designed to input, analyze, transform, and organize numerical datasets.
+A menu-driven Python application designed to input, analyze, filter, and organize numerical datasets using different Python programming techniques.
 
-This project allows users to perform various operations on a 1D array, including data analysis, factorial calculation, threshold filtering, sorting, and statistical calculations.
-
-It demonstrates the practical implementation of Python fundamentals, functions, recursion, lambda expressions, filter functions, and list operations.
+The program allows users to perform operations on a 1D array, including data summary, factorial calculation using recursion, threshold filtering, sorting, and dataset statistics.
 
 ---
 
@@ -12,20 +10,20 @@ It demonstrates the practical implementation of Python fundamentals, functions, 
 
 ▶️ **[CLICK HERE TO WATCH THE PROJECT DEMONSTRATION](PASTE_YOUR_VIDEO_LINK_HERE)**
 
-*Watch the complete working demonstration of the Data Analyzer and Transformer Program.*
+*Watch the complete working demonstration of this Python project.*
 
 ---
 
 ## ✨ Features
 
 ### 1. Input Data
-- Accept numerical data separated by spaces.
-- Convert entered values into integers.
-- Store the values in a 1D Python list.
-- Display a successful data storage message.
+- Accepts multiple numerical values separated by spaces.
+- Converts the entered values into integers.
+- Stores the values in a Python list representing a 1D array.
+- Displays the stored dataset.
 
 ### 2. Display Data Summary
-Displays an overview of the dataset, including:
+Displays a summary of the stored dataset:
 - Total number of elements.
 - Minimum value.
 - Maximum value.
@@ -34,36 +32,35 @@ Displays an overview of the dataset, including:
 
 ### 3. Calculate Factorial
 - Accepts a number from the user.
-- Calculates its factorial using recursion.
-- Uses a user-defined function.
-- Displays the factorial result.
+- Calculates factorial using a recursive function.
+- Uses a base condition to stop recursion.
+- Displays the calculated factorial.
 
 ### 4. Filter Data by Threshold
 - Accepts a threshold value.
-- Filters elements greater than the specified threshold.
-- Uses Python's `filter()` function and a `lambda` expression.
-- Displays the filtered dataset.
+- Filters all elements less than or equal to the given threshold.
+- Uses Python's `filter()` function.
+- Uses a `lambda` expression to apply the filtering condition.
 
 ### 5. Sort Data
 Provides two sorting options:
 
-- **Ascending Order:** Sorts numbers from smallest to largest.
-- **Descending Order:** Sorts numbers from largest to smallest.
+- **Ascending Order:** Sorts values from smallest to largest.
+- **Descending Order:** Sorts values from largest to smallest.
 
 Uses Python's built-in `sorted()` function.
 
 ### 6. Display Dataset Statistics
 Calculates and displays:
-- Maximum value.
+- Total number of elements.
 - Minimum value.
+- Maximum value.
 - Sum of all values.
 - Average of all values.
 
-Uses user-defined functions and loops to perform statistical calculations.
-
 ### 7. Exit Program
 - Terminates the application.
-- Uses the `break` statement to exit the main loop.
+- Uses the `break` statement to exit the menu loop.
 
 ---
 
@@ -72,21 +69,11 @@ Uses user-defined functions and loops to perform statistical calculations.
 ### Input Data
 
 ```text
-1. Input Data
-2. Display Data Summary
-3. Calculate Factorial
-4. Filter Data by Threshold
-5. Sort Data
-6. Display Dataset Statistics
-7. Exit Program
-
 Please enter your Choice:- 1
 
-Enter data for 1D array (separated by spaces):
-10 20 30 40 50
+Enter data for 1D array(separated by spaces): 10 20 30 40 50
 
 [10, 20, 30, 40, 50]
-
 Data has been stored successfully!
 ```
 
@@ -112,9 +99,10 @@ Factorial of 5 is: 120
 ### Filter Data by Threshold
 
 ```text
-Enter the threshold: 25
+Enter a Threshold value to filter out data above this value:
+Enter the threshold: 30
 
-Filtered data: [30, 40, 50]
+Filtered data: [10, 20, 30]
 ```
 
 ### Sorting Data
@@ -126,8 +114,17 @@ Choose sorting option:
 
 Enter your choice: 2
 
-Sorted Data in Descending Order:
-[50, 40, 30, 20, 10]
+Sorted Data in Descending Order: [50, 40, 30, 20, 10]
+```
+
+### Dataset Statistics
+
+```text
+Total elements: 5
+Minimum value: 10
+Maximum value: 50
+Sum: 150
+Average: 30.0
 ```
 
 ---
@@ -145,25 +142,25 @@ Sorted Data in Descending Order:
 
 | Concept | Purpose |
 |---|---|
-| Variables | Store dataset and calculated values |
+| Variables | Store dataset and calculated results |
 | Lists | Store numerical data |
 | `input()` | Accept user input |
 | `int()` | Convert input into integers |
-| `map()` | Convert multiple inputs into integers |
+| `map()` | Convert multiple values into integers |
 | `split()` | Separate space-separated values |
-| `while` loop | Keep the menu running |
-| `for` loop | Iterate through dataset elements |
+| `while` loop | Repeat the main menu |
+| `for` / recursion | Process data and calculate factorial |
 | Conditional statements | Handle menu selections |
-| User-defined functions | Perform statistical calculations |
+| User-defined functions | Implement factorial calculation |
 | Recursion | Calculate factorial |
 | `lambda` | Define an anonymous function |
-| `filter()` | Filter values by threshold |
-| `sorted()` | Sort numerical data |
+| `filter()` | Filter values using a condition |
+| `sorted()` | Sort numerical values |
 | `min()` | Find minimum value |
 | `max()` | Find maximum value |
-| `sum()` | Calculate total |
+| `sum()` | Calculate the total |
 | `len()` | Count dataset elements |
-| `break` | Exit the program |
+| `break` | Exit the application |
 
 ---
 
@@ -171,7 +168,7 @@ Sorted Data in Descending Order:
 
 ### Step 1: Install Python
 
-Download and install Python from:
+Download Python from:
 
 https://www.python.org/downloads/
 
@@ -187,15 +184,15 @@ git clone YOUR_GITHUB_REPOSITORY_LINK
 cd Data-Analyzer-and-Transformer
 ```
 
-### Step 4: Run the Python Program
+### Step 4: Run the Application
 
 ```bash
 python main.py
 ```
 
-### Step 5: Select an Operation
+### Step 5: Select an Option
 
-Choose an option from the main menu and follow the instructions displayed in the terminal.
+Choose any option from the main menu and follow the instructions displayed in the terminal.
 
 ---
 
@@ -203,7 +200,7 @@ Choose an option from the main menu and follow the instructions displayed in the
 
 ```text
 
-├── PR.4 Funcational-Treat 
+├── PR.4 Functional-Treat.py
 └── README.md
 ```
 
@@ -211,18 +208,16 @@ Choose an option from the main menu and follow the instructions displayed in the
 
 ## 🎯 Learning Objectives
 
-The main objective of this project is to develop practical knowledge of Python programming and understand how different programming concepts work together.
+This project helped me understand and practice:
 
-Through this project, I practiced:
-
-- Working with 1D arrays and lists.
+- Working with 1D arrays and Python lists.
 - Performing mathematical calculations.
-- Understanding recursion through factorial calculation.
+- Implementing recursion through factorial calculation.
 - Using lambda expressions and the filter function.
-- Sorting numerical datasets.
-- Creating and using user-defined functions.
+- Filtering numerical data based on conditions.
+- Sorting datasets in ascending and descending order.
 - Calculating basic statistical values.
-- Implementing menu-driven programming.
+- Building interactive menu-driven applications.
 - Improving logical thinking and problem-solving skills.
 
 ---
@@ -230,12 +225,11 @@ Through this project, I practiced:
 ## 🔮 Future Improvements
 
 - Add input validation and error handling.
-- Support 2D arrays and matrix operations.
-- Add median and mode calculations.
-- Add ascending and descending sorting options with custom logic.
-- Export analyzed data into CSV files.
-- Add graphical data visualization.
-- Save datasets for future use.
+- Add support for 2D arrays and matrices.
+- Include median and mode calculations.
+- Add more filtering conditions.
+- Save datasets using file handling.
+- Generate graphical data visualizations.
 
 ---
 
